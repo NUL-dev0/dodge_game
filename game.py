@@ -2,6 +2,7 @@ import pygame
 import config
 from player import Player
 from enemy import Enemy
+import random #追加
 
 # ========================================
 # ゲーム管理クラス
@@ -33,6 +34,9 @@ class Game:
         # 敵のリセットフラグを追跡（スコア加算判定用）
         self.enemy_reset_flags = [False] * config.ENEMY_COUNT
     
+        # ランダムな背景色を選択
+        self.current_background_color = random.choice(config.BACKGROUND_COLORS) #追加
+
     def update(self, keys):
         """
         ゲーム状態を更新
@@ -85,6 +89,10 @@ class Game:
         Args:
             screen: Pygame のサーフェスオブジェクト
         """
+
+        # 現在のランダムな背景色で塗りつぶし
+        screen.fill(self.current_background_color) # <-- これを追加
+
         # プレイヤーの描画
         self.player.draw(screen)
         

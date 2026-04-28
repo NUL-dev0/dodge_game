@@ -39,3 +39,11 @@ FONT_SIZE_SMALL = 18        # 小（その他テキスト用）
 # ゲーム設定
 BACKGROUND_COLOR = COLOR_BLACK  # 背景色
 INITIAL_SCORE = 0               # 初期スコア
+
+# 新しい背景色オプションを追加
+BACKGROUND_COLORS = [
+    COLOR_BLACK,
+    (50, 50, 50),  # ダークグレー
+    (0, 0, 50),    # ダークブルー
+    (50, 0, 0)     # ダークレッド
+]

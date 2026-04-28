@@ -47,7 +47,7 @@ def main():
                 game.update(keys)
             
             # 画面をクリア（背景色で塗りつぶし）
-            screen.fill(config.BACKGROUND_COLOR)
+            # screen.fill(config.BACKGROUND_COLOR)
             
             # ゲーム画面を描画
             game.draw(screen)
